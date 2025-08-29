@@ -1,0 +1,10 @@
+com\hima\dto\ProductResponse.class
+com\hima\model\Product.class
+com\hima\controller\ProductController.class
+com\hima\service\ProductService.class
+com\hima\ProductService1Application.class
+com\hima\model\Product$ProductBuilder.class
+com\hima\dto\ProductResponse$ProductResponseBuilder.class
+com\hima\repository\ProductRepository.class
+com\hima\dto\ProductRequest$ProductRequestBuilder.class
+com\hima\dto\ProductRequest.class

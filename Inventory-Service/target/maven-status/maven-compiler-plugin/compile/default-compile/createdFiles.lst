@@ -1,0 +1,7 @@
+com\hima\controller\InventoryController.class
+com\hima\dto\InventoryResponse.class
+com\hima\model\Inventory.class
+com\hima\repository\InventoryRepository.class
+com\hima\dto\InventoryResponse$InventoryResponseBuilder.class
+com\hima\InventoryServiceApplication.class
+com\hima\service\InventoryService.class
